@@ -1,0 +1,11 @@
+# Local virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Private pairing data / credentials generated at runtime
+pairing.json
+host-config.json
+host-cert.pem
+host-key.pem
+*.pem
