@@ -67,4 +67,3 @@ Input forwarding activates automatically if Parsec is in focus on the client and
 - [ZeroTier](https://www.zerotier.com/) — private network connecting the two PCs.
 - [Microsoft Windows Raw Input documentation](https://learn.microsoft.com/windows/win32/inputdev/about-raw-input) — keyboard and mouse capture.
 - [Python](https://www.python.org/), [hidapi](https://pypi.org/project/hidapi/) and [cryptography](https://cryptography.io/) — runtime, driver communication and certificate generation.
-- [Gatherion guide](https://gatherion.nullz.dev/guide) — the original reference that pointed us to FakerInput use with AION 2. Gatherion is not required or integrated into this project.
